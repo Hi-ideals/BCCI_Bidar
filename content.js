@@ -182,6 +182,15 @@ const SITE = {
   ],
 
   news: [
+    { image: "Highlights/Articles/BCCI-11.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-10.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-9.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-8.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-7.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-6.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-5.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-4.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-3.jpg", title: "MP Sagar Khandre's assurance at a meeting with entrepreneurs: Efforts to be made to upgrade the Bidar-Kalaburagi railway line.", date: "2026-12-20", link: "#" },
     { image: "Highlights/Articles/BCCI-1.webp", title: "BCCI Meets District Collector on Industrial Development", date: "2025-12-10", link: "#" },
     { image: "Highlights/Articles/BCCI-33.webp", title: "Chamber Submits Memorandum on GST Relief for SMEs", date: "2025-12-05", link: "#" },
     { image: "Highlights/Articles/BCCI-2.webp", title: "BCCI Hosts Annual Business Excellence Awards", date: "2025-11-28", link: "#" },
