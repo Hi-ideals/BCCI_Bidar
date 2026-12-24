@@ -276,7 +276,8 @@ const SITE = {
       { image: "Highlights/Archives/8.webp", caption: "Historical Document Archive 8" },
       { image: "Highlights/Archives/9.webp", caption: "Historical Document Archive 9" },
       { image: "Highlights/Archives/10.webp", caption: "Historical Document Archive 10" },
-      { image: "Highlights/Archives/11.webp", caption: "Historical Document Archive 11" }
+      { image: "Highlights/Archives/11.webp", caption: "Historical Document Archive 11" },
+      { image: "Highlights/Archives/12.webp", caption: "Historical Document Archive 11" }
     ]
   },
 
