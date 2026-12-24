@@ -358,13 +358,13 @@ const SITE = {
     { name: "Sri. P. Narayanrao", role: "M.C. Member, BCCI, Bidar", image: "images/9p.webp" },
     { name: "Sri. Veerkumar Majge", role: "M.C. Member, BCCI, Bidar", image: "images/12v.webp" },
     { name: "Sri. Prakash B. Patil", role: "M.C. Member, BCCI, Bidar", image: "images/Prakash.webp" },
-    { name: "Sri. Ashok Rejantal", role: "M.C. Member (Ind), BCCI. Bidar", image: "images/membeA.png" },
+    { name: "Sri. Ashok Rejantal", role: "M.C. Member (Ind), BCCI. Bidar", image: "images/Sri. Ashok Rejantal.webp" },
     { name: "Sri. Suryakant Almaje", role: "M.C. Member, BCCI, Bidar", image: "images/Suryakanth.webp" },
     { name: "Sri. Sunil Motti", role: "M.C. Member, BCCI, Bidar", image: "images/Sunil.webp" },
     { name: "Sri. Kapil Sharnappa Hugar", role: "M.C. Member, BCCI, Bidar", image: "images/Kapil.webp" },
     { name: "Sri. Jayesh Kumar", role: "M.C. Member, BCCI, Bidar", image: "images/Jayesh.webp" },
     { name: "Sri. Sachchidanand Chidre", role: "M.C. Member, BCCI, Bidar", image: "images/Sachidanand.webp" },
-    { name: "Smt. Vijaylaxmi Chonde", role: "M.C. Member (Ladies), BCCI, Bidar", image: "images/membeA.png" },
+    { name: "Smt. Vijaylaxmi Chonde", role: "M.C. Member (Ladies), BCCI, Bidar", image: "images/Smt. Vijaylaxmi Chonde.webp" },
     { name: "Smt. Seema Kulkarni", role: "M.C. Member, BCCI, Bidar", image: "images/Smt_.webp" }
   ],
 
