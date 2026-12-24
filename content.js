@@ -252,6 +252,7 @@ const SITE = {
 
   gallery: {
     recent: [
+      { image: "Highlights/Archives/13.webp", caption: "" },
       { image: "Highlights/Archives/12.webp", caption: "" },
       { image: "Highlights/Recent Events/Slid1.png", caption: "" },
       { image: "Highlights/Recent Events/Slid5.webp", caption: "" },
