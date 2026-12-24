@@ -209,6 +209,7 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-58.webp", title: "Construct good-quality roads in Bidar.", date: "2026-11-19", link: "#" },
     { image: "Highlights/Articles/BCCI-59.webp", title: "Construct good-quality roads in Bidar.", date: "2026-11-19", link: "#" },
     { image: "Highlights/Articles/BCCI-60.webp", title: "Construct good-quality roads in Bidar.", date: "2026-11-19", link: "#" },
+    { image: "Highlights/Articles/BCCI-71.webp", title: "Business associations urge the government to fix the drainage system.", date: "2026-10-15", link: "#" },
     { image: "Highlights/Articles/BCCI-1.webp", title: "BCCI Meets District Collector on Industrial Development", date: "2025-12-10", link: "#" },
     { image: "Highlights/Articles/BCCI-33.webp", title: "Chamber Submits Memorandum on GST Relief for SMEs", date: "2025-12-05", link: "#" },
     { image: "Highlights/Articles/BCCI-2.webp", title: "BCCI Hosts Annual Business Excellence Awards", date: "2025-11-28", link: "#" },
