@@ -195,7 +195,7 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-62.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
     { image: "Highlights/Articles/BCCI-63.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
     { image: "Highlights/Articles/BCCI-64.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },         
-                                                                                                                                                                                                                                                                              
+    { image: "Highlights/Articles/BCCI-65.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },                                                                                                                                                                                                                                                      
     { image: "Highlights/Articles/BCCI-66.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
     { image: "Highlights/Articles/BCCI-67.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
     { image: "Highlights/Articles/BCCI-68.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
