@@ -328,6 +328,7 @@ const SITE = {
       { image: "Highlights/Archives/18.webp", caption: "" },
       { image: "Highlights/Archives/17.webp", caption: "" },
       { image: "Highlights/Archives/16.webp", caption: "" },
+      { image: "Highlights/Archives/15.webp", caption: "" },
       { image: "Highlights/Archives/13.webp", caption: "" },
       { image: "Highlights/Archives/12.webp", caption: "" },
       { image: "Highlights/Recent Events/Slid1.png", caption: "" },
