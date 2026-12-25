@@ -201,6 +201,9 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-68.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
     { image: "Highlights/Articles/BCCI-69.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
     { image: "Highlights/Articles/BCCI-70.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
+    { image: "Highlights/Articles/BCCI-105.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
+    { image: "Highlights/Articles/BCCI-106.webp", title: "Restart flight services from Bidar to Bengaluru.", date: "2026-12-09", link: "#" },
+    { image: "Highlights/Articles/BCCI-104.webp", title: "Ashok receives the Business Excellence Award.", date: "2026-12-04", link: "#" },
     { image: "Highlights/Articles/BCCI-79.webp", title: "Install HT covered conductors on electric power lines.", date: "2026-12-03", link: "#" },
     { image: "Highlights/Articles/BCCI-80.webp", title: "Install HT covered conductors on electric power lines.", date: "2026-12-03", link: "#" },
     { image: "Highlights/Articles/BCCI-81.webp", title: "Install HT covered conductors on electric power lines.", date: "2026-12-03", link: "#" },
@@ -221,7 +224,7 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-95.webp", title: "Demand for city buses to stop at designated bus stops.", date: "2026-11-14", link: "#" },
     { image: "Highlights/Articles/BCCI-96.webp", title: "Demand for city buses to stop at designated bus stops.", date: "2026-11-14", link: "#" },
     { image: "Highlights/Articles/BCCI-98.webp", title: "Demand for city buses to stop at designated bus stops.", date: "2026-11-14", link: "#" },
-    
+    { image: "Highlights/Articles/BCCI-103.webp", title: "Provide sleeper train services to the Kalyana Karnataka region.", date: "2026-10-31", link: "#" },
     { image: "Highlights/Articles/BCCI-85.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
     { image: "Highlights/Articles/BCCI-86.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
     { image: "Highlights/Articles/BCCI-87.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
@@ -229,6 +232,8 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-89.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
     { image: "Highlights/Articles/BCCI-90.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
     { image: "Highlights/Articles/BCCI-91.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
+    { image: "Highlights/Articles/BCCI-101.webp", title: "Provide road connectivity from New Adarsh Colony to Udgir.", date: "2026-10-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-100.webp", title: "Recruit staff for the examination.", date: "2026-10-18", link: "#" },
     { image: "Highlights/Articles/BCCI-71.webp", title: "Business associations urge the government to fix the drainage system.", date: "2026-10-15", link: "#" },
     { image: "Highlights/Articles/BCCI-72.webp", title: "Business associations urge the government to fix the drainage system.", date: "2026-10-15", link: "#" },
     { image: "Highlights/Articles/BCCI-73.webp", title: "Business associations urge the government to fix the drainage system.", date: "2026-10-15", link: "#" },
@@ -242,8 +247,12 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-2.webp", title: "BCCI Hosts Annual Business Excellence Awards", date: "2025-11-28", link: "#" },
     { image: "Highlights/Articles/Screenshot 2026-06-17 180041.png", title: "Workshop on Digital Payments for Local Traders", date: "2025-11-15", link: "#" },
     { image: "Highlights/Articles/BCCI-52.webp", title: "BCCI Delegation Visits Industrial Area in Bidar", date: "2025-11-01", link: "#" },
-  
-    { image: "Highlights/Articles/BCCI-20.webp", title: "Chamber Launches MSME Helpdesk for New Registrations", date: "2025-10-20", link: "#" }
+    { image: "Highlights/Articles/BCCI-20.webp", title: "Chamber Launches MSME Helpdesk for New Registrations", date: "2025-10-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-98.webp", title: "Support for stopping the 21st road project.", date: "2026-10-20", link: "#" },
+    { image: "Highlights/Articles/BCCI-99.webp", title: "Establish the BSSK factory.", date: "2026-10-21", link: "#" },
+    
+
+
   ],
 
   testimonials: [
