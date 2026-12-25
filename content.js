@@ -243,14 +243,14 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-76.webp", title: "Business associations urge the government to fix the drainage system.", date: "2026-10-15", link: "#" },
     { image: "Highlights/Articles/BCCI-77.webp", title: "Business associations urge the government to fix the drainage system.", date: "2026-10-15", link: "#" },
     { image: "Highlights/Articles/BCCI-78.webp", title: "Business associations urge the government to fix the drainage system.", date: "2026-10-15", link: "#" },
+    { image: "Highlights/Articles/BCCI-99.webp", title: "Establish the BSSK factory.", date: "2026-10-21", link: "#" },
+    { image: "Highlights/Articles/BCCI-98.webp", title: "Support for stopping the 21st road project.", date: "2026-10-20", link: "#" },
     { image: "Highlights/Articles/BCCI-1.webp", title: "BCCI Meets District Collector on Industrial Development", date: "2025-12-10", link: "#" },
     { image: "Highlights/Articles/BCCI-33.webp", title: "Chamber Submits Memorandum on GST Relief for SMEs", date: "2025-12-05", link: "#" },
     { image: "Highlights/Articles/BCCI-2.webp", title: "BCCI Hosts Annual Business Excellence Awards", date: "2025-11-28", link: "#" },
     { image: "Highlights/Articles/Screenshot 2026-06-17 180041.png", title: "Workshop on Digital Payments for Local Traders", date: "2025-11-15", link: "#" },
     { image: "Highlights/Articles/BCCI-52.webp", title: "BCCI Delegation Visits Industrial Area in Bidar", date: "2025-11-01", link: "#" },
-    { image: "Highlights/Articles/BCCI-20.webp", title: "Chamber Launches MSME Helpdesk for New Registrations", date: "2025-10-20", link: "#" },
-    { image: "Highlights/Articles/BCCI-98.webp", title: "Support for stopping the 21st road project.", date: "2026-10-20", link: "#" },
-    { image: "Highlights/Articles/BCCI-99.webp", title: "Establish the BSSK factory.", date: "2026-10-21", link: "#" }
+    { image: "Highlights/Articles/BCCI-20.webp", title: "Chamber Launches MSME Helpdesk for New Registrations", date: "2025-10-20", link: "#" }
   ],
 
   testimonials: [
