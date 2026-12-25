@@ -224,7 +224,6 @@ const SITE = {
     { image: "Highlights/Articles/BCCI-95.webp", title: "Demand for city buses to stop at designated bus stops.", date: "2026-11-14", link: "#" },
     { image: "Highlights/Articles/BCCI-96.webp", title: "Demand for city buses to stop at designated bus stops.", date: "2026-11-14", link: "#" },
     { image: "Highlights/Articles/BCCI-97.webp", title: "Demand for city buses to stop at designated bus stops.", date: "2026-11-14", link: "#" },
-    { image: "Highlights/Articles/BCCI-98.webp", title: "Demand for city buses to stop at designated bus stops.", date: "2026-11-14", link: "#" },
     { image: "Highlights/Articles/BCCI-103.webp", title: "Provide sleeper train services to the Kalyana Karnataka region.", date: "2026-10-31", link: "#" },
     { image: "Highlights/Articles/BCCI-85.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
     { image: "Highlights/Articles/BCCI-86.webp", title: "Demand for the construction of straight roads in Bidar.", date: "2026-10-23", link: "#" },
