@@ -35,7 +35,7 @@ const SITE = {
         { label: "Archives", href: "gallery.html?tab=archives" }
       ]
     },
-    
+    { label: "Gallery", href: "gallery.html?tab=archives" }
     { label: "Contact", href: "contact.html" }
   ],
 
