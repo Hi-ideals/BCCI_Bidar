@@ -40,7 +40,7 @@ const SITE = {
   ],
 
   ticker: [
-    { text: "" }
+ 
   ],
 
   hero: [
